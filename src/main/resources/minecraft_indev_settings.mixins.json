@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "net.indev.settings",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "OptionsScreenMixin",
+    "HideFoodBarMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
